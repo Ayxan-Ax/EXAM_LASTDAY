@@ -11,6 +11,7 @@ interface SetupScreenProps {
   onStart: () => void;
   totalQuestions: number;
   issueCount: number;
+  mistakeCount: number;
 }
 
 const RANGES: { id: QuestionRange; label: string; desc: string }[] = [
@@ -31,6 +32,7 @@ export default function SetupScreen({
   onStart,
   totalQuestions,
   issueCount,
+  mistakeCount,
 }: SetupScreenProps) {
   return (
     <div className="max-w-2xl mx-auto bg-white dark:bg-[#111A16] border border-[#DDE3DF] dark:border-[#22332B] rounded-lg p-6 sm:p-8 space-y-8 transition-colors">
@@ -82,6 +84,32 @@ export default function SetupScreen({
               </button>
             );
           })}
+
+          <button
+            disabled={mistakeCount === 0}
+            onClick={() => onRangeChange('mistakes')}
+            className={`sm:col-span-2 p-3.5 rounded-lg border text-left transition-colors cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed ${
+              selectedRange === 'mistakes'
+                ? 'border-red-600 bg-red-600 text-white'
+                : 'border-red-200 dark:border-red-900 bg-red-50/60 dark:bg-red-950/30 text-red-900 dark:text-red-200 hover:border-red-500'
+            }`}
+          >
+            <div className="flex items-center justify-between font-semibold text-sm">
+              <span>Tez-tez səhv edilənlər</span>
+              <span className="font-mono text-xs">{mistakeCount} sual</span>
+            </div>
+            <p
+              className={`text-xs mt-1 ${
+                selectedRange === 'mistakes'
+                  ? 'text-white/80'
+                  : 'text-red-800/75 dark:text-red-300/75'
+              }`}
+            >
+              {mistakeCount > 0
+                ? 'Ən çox səhv etdiyin sualları təkrar işlə'
+                : 'Hələ səhv edilən sual qeydə alınmayıb'}
+            </p>
+          </button>
         </div>
       </section>
 

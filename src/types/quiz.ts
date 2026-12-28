@@ -24,4 +24,5 @@ export type QuestionRange =
   | '151-200'
   | '201-250'
   | '251-300'
+  | 'mistakes'
   | 'mix';

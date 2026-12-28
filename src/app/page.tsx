@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useEffect, useCallback } from 'react';
 import { Moon, Sun } from 'lucide-react';
 import { felsefeQuestions } from '@/data/felsefe';
 import { Question, QuestionRange, QuizMode } from '@/types/quiz';
@@ -10,19 +10,40 @@ import ResultScreen from '@/components/ResultScreen';
 
 type Screen = 'setup' | 'quiz' | 'result';
 
+export interface MistakeStat {
+  questionId: number;
+  wrongCount: number;
+}
+
 export default function HomePage() {
   const [screen, setScreen] = useState<Screen>('setup');
   const [range, setRange] = useState<QuestionRange>('1-50');
   const [mode, setMode] = useState<QuizMode>('instant');
   const [activeQuestions, setActiveQuestions] = useState<Question[]>([]);
   const [answers, setAnswers] = useState<Record<number, 'a' | 'b' | 'c' | 'd' | 'e'>>({});
-  const [isDark, setIsDark] = useState(() =>
-    typeof window !== 'undefined' && localStorage.getItem('exam-theme') === 'dark'
-  );
+  const [isDark, setIsDark] = useState(false);
+  const [mistakes, setMistakes] = useState<MistakeStat[]>([]);
+
+  const fetchMistakes = useCallback(async () => {
+    try {
+      const res = await fetch('/api/mistakes');
+      if (res.ok) {
+        const data: MistakeStat[] = await res.json();
+        setMistakes(data);
+      }
+    } catch (err) {
+      console.error('Səhv suallar oxunmadı:', err);
+    }
+  }, []);
 
   useEffect(() => {
-    document.documentElement.classList.toggle('dark', isDark);
-  }, [isDark]);
+    const saved = localStorage.getItem('exam-theme');
+    if (saved === 'dark') {
+      setIsDark(true);
+      document.documentElement.classList.add('dark');
+    }
+    fetchMistakes();
+  }, [fetchMistakes]);
 
   const toggleTheme = () => {
     setIsDark((prev) => {
@@ -42,6 +63,11 @@ export default function HomePage() {
     let filtered: Question[] = [];
     if (range === 'mix') {
       filtered = [...felsefeQuestions].sort(() => Math.random() - 0.5);
+    } else if (range === 'mistakes') {
+      const mistakeIds = mistakes.map((m) => m.questionId);
+      filtered = mistakeIds
+        .map((id) => felsefeQuestions.find((q) => q.id === id))
+        .filter((q): q is Question => Boolean(q));
     } else {
       const [start, end] = range.split('-').map(Number);
       filtered = felsefeQuestions.filter((q) => q.id >= start && q.id <= end);
@@ -49,6 +75,46 @@ export default function HomePage() {
     setActiveQuestions(filtered);
     setAnswers({});
     setScreen('quiz');
+  };
+
+  const finishQuiz = async () => {
+    const correct = activeQuestions.filter(
+      (q) => q.correctAnswer !== '?' && answers[q.id] === q.correctAnswer
+    ).length;
+
+    const wrongAnswers = activeQuestions
+      .filter(
+        (q) =>
+          q.correctAnswer !== '?' &&
+          answers[q.id] &&
+          answers[q.id] !== q.correctAnswer
+      )
+      .map((q) => ({
+        questionId: q.id,
+        selectedOpt: answers[q.id],
+        correctOpt: q.correctAnswer,
+      }));
+
+    try {
+      await fetch('/api/attempts', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          subject: 'felsefe',
+          range,
+          mode,
+          total: activeQuestions.length,
+          correct,
+          wrong: wrongAnswers.length,
+          wrongAnswers,
+        }),
+      });
+      await fetchMistakes();
+    } catch (err) {
+      console.error('Nəticə bazaya yazılmadı:', err);
+    }
+
+    setScreen('result');
   };
 
   return (
@@ -73,6 +139,7 @@ export default function HomePage() {
           onStart={startQuiz}
           totalQuestions={felsefeQuestions.length}
           issueCount={issueCount}
+          mistakeCount={mistakes.length}
         />
       )}
 
@@ -85,7 +152,7 @@ export default function HomePage() {
             setAnswers((prev) => ({ ...prev, [qId]: opt }))
           }
           onRestart={startQuiz}
-          onFinish={() => setScreen('result')}
+          onFinish={finishQuiz}
           onExit={() => setScreen('setup')}
         />
       )}
