@@ -15,17 +15,14 @@ export default function HomePage() {
   const [range, setRange] = useState<QuestionRange>('1-50');
   const [mode, setMode] = useState<QuizMode>('instant');
   const [activeQuestions, setActiveQuestions] = useState<Question[]>([]);
-  const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, 'a' | 'b' | 'c' | 'd' | 'e'>>({});
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(() =>
+    typeof window !== 'undefined' && localStorage.getItem('exam-theme') === 'dark'
+  );
 
   useEffect(() => {
-    const saved = localStorage.getItem('exam-theme');
-    if (saved === 'dark') {
-      setIsDark(true);
-      document.documentElement.classList.add('dark');
-    }
-  }, []);
+    document.documentElement.classList.toggle('dark', isDark);
+  }, [isDark]);
 
   const toggleTheme = () => {
     setIsDark((prev) => {
@@ -51,7 +48,6 @@ export default function HomePage() {
     }
     setActiveQuestions(filtered);
     setAnswers({});
-    setCurrentIndex(0);
     setScreen('quiz');
   };
 
@@ -83,13 +79,11 @@ export default function HomePage() {
       {screen === 'quiz' && activeQuestions.length > 0 && (
         <QuizScreen
           questions={activeQuestions}
-          currentIndex={currentIndex}
           answers={answers}
           mode={mode}
           onSelectAnswer={(qId, opt) =>
             setAnswers((prev) => ({ ...prev, [qId]: opt }))
           }
-          onNavigate={setCurrentIndex}
           onRestart={startQuiz}
           onFinish={() => setScreen('result')}
           onExit={() => setScreen('setup')}
