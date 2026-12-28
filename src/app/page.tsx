@@ -1,69 +1,109 @@
-import Image from "next/image";
+'use client';
 
-export default function Home() {
+import { useState, useMemo, useEffect } from 'react';
+import { Moon, Sun } from 'lucide-react';
+import { felsefeQuestions } from '@/data/felsefe';
+import { Question, QuestionRange, QuizMode } from '@/types/quiz';
+import SetupScreen from '@/components/SetupScreen';
+import QuizScreen from '@/components/QuizScreen';
+import ResultScreen from '@/components/ResultScreen';
+
+type Screen = 'setup' | 'quiz' | 'result';
+
+export default function HomePage() {
+  const [screen, setScreen] = useState<Screen>('setup');
+  const [range, setRange] = useState<QuestionRange>('1-50');
+  const [mode, setMode] = useState<QuizMode>('instant');
+  const [activeQuestions, setActiveQuestions] = useState<Question[]>([]);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [answers, setAnswers] = useState<Record<number, 'a' | 'b' | 'c' | 'd' | 'e'>>({});
+  const [isDark, setIsDark] = useState(false);
+
+  useEffect(() => {
+    const saved = localStorage.getItem('exam-theme');
+    if (saved === 'dark') {
+      setIsDark(true);
+      document.documentElement.classList.add('dark');
+    }
+  }, []);
+
+  const toggleTheme = () => {
+    setIsDark((prev) => {
+      const next = !prev;
+      document.documentElement.classList.toggle('dark', next);
+      localStorage.setItem('exam-theme', next ? 'dark' : 'light');
+      return next;
+    });
+  };
+
+  const issueCount = useMemo(
+    () => felsefeQuestions.filter((q) => Boolean(q.issue)).length,
+    []
+  );
+
+  const startQuiz = () => {
+    let filtered: Question[] = [];
+    if (range === 'mix') {
+      filtered = [...felsefeQuestions].sort(() => Math.random() - 0.5);
+    } else {
+      const [start, end] = range.split('-').map(Number);
+      filtered = felsefeQuestions.filter((q) => q.id >= start && q.id <= end);
+    }
+    setActiveQuestions(filtered);
+    setAnswers({});
+    setCurrentIndex(0);
+    setScreen('quiz');
+  };
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <main className="min-h-screen bg-[#F4F6F4] dark:bg-[#0B120F] text-[#141A17] dark:text-[#E7ECE9] py-10 px-4 transition-colors">
+      <div className="max-w-2xl mx-auto flex justify-end mb-4">
+        <button
+          onClick={toggleTheme}
+          aria-label="Temanı dəyiş"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#DDE3DF] dark:border-[#22332B] bg-white dark:bg-[#111A16] text-xs font-medium text-[#141A17] dark:text-[#E7ECE9] hover:border-[#0F3D2E] dark:hover:border-[#2F7A5D] transition-colors cursor-pointer"
+        >
+          {isDark ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />}
+          {isDark ? 'Light' : 'Dark'}
+        </button>
+      </div>
+
+      {screen === 'setup' && (
+        <SetupScreen
+          selectedRange={range}
+          onRangeChange={setRange}
+          selectedMode={mode}
+          onModeChange={setMode}
+          onStart={startQuiz}
+          totalQuestions={felsefeQuestions.length}
+          issueCount={issueCount}
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      )}
+
+      {screen === 'quiz' && activeQuestions.length > 0 && (
+        <QuizScreen
+          questions={activeQuestions}
+          currentIndex={currentIndex}
+          answers={answers}
+          mode={mode}
+          onSelectAnswer={(qId, opt) =>
+            setAnswers((prev) => ({ ...prev, [qId]: opt }))
+          }
+          onNavigate={setCurrentIndex}
+          onRestart={startQuiz}
+          onFinish={() => setScreen('result')}
+          onExit={() => setScreen('setup')}
+        />
+      )}
+
+      {screen === 'result' && (
+        <ResultScreen
+          questions={activeQuestions}
+          answers={answers}
+          onRestart={startQuiz}
+          onHome={() => setScreen('setup')}
+        />
+      )}
+    </main>
   );
 }
