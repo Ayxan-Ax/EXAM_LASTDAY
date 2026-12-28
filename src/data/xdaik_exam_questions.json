@@ -1,0 +1,1329 @@
+{
+  "title": "XDAIK English Exam Practice Question Bank",
+  "version": "1.1",
+  "language": "en",
+  "questions": [
+    {
+      "id": "GI1",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "I can't afford to waste / wasting any more time.",
+      "correct_answer": "to waste",
+      "options": "choice",
+      "explanation": "afford + to-infinitive"
+    },
+    {
+      "id": "GI2",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "She suggested to take / taking a short break.",
+      "correct_answer": "taking",
+      "options": "choice",
+      "explanation": "suggest + gerund"
+    },
+    {
+      "id": "GI3",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "They decided to change / changing their plans.",
+      "correct_answer": "to change",
+      "options": "choice",
+      "explanation": "decide + to-infinitive"
+    },
+    {
+      "id": "GI4",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "He avoids to use / using social media before exams.",
+      "correct_answer": "using",
+      "options": "choice",
+      "explanation": "avoid + gerund"
+    },
+    {
+      "id": "GI5",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "I hope to finish / finishing the project today.",
+      "correct_answer": "to finish",
+      "options": "choice",
+      "explanation": "hope + to-infinitive"
+    },
+    {
+      "id": "GI6",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "We considered to move / moving to another city.",
+      "correct_answer": "moving",
+      "options": "choice",
+      "explanation": "consider + gerund"
+    },
+    {
+      "id": "GI7",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "She promised to help / helping me with the assignment.",
+      "correct_answer": "to help",
+      "options": "choice",
+      "explanation": "promise + to-infinitive"
+    },
+    {
+      "id": "GI8",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "He admitted to make / making a mistake.",
+      "correct_answer": "making",
+      "options": "choice",
+      "explanation": "admit + gerund"
+    },
+    {
+      "id": "GI9",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "I really enjoy to learn / learning new languages.",
+      "correct_answer": "learning",
+      "options": "choice",
+      "explanation": "enjoy + gerund"
+    },
+    {
+      "id": "GI10",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "They agreed to meet / meeting again next week.",
+      "correct_answer": "to meet",
+      "options": "choice",
+      "explanation": "agree + to-infinitive"
+    },
+    {
+      "id": "GIW1",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "I can't afford ______ more time. (waste)",
+      "correct_answer": "to waste",
+      "explanation": "Use the verb pattern required by the main verb."
+    },
+    {
+      "id": "GIW2",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "She suggested ______ the problem again. (discuss)",
+      "correct_answer": "discussing",
+      "explanation": "Use the verb pattern required by the main verb."
+    },
+    {
+      "id": "GIW3",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "They decided ______ a new system. (introduce)",
+      "correct_answer": "to introduce",
+      "explanation": "Use the verb pattern required by the main verb."
+    },
+    {
+      "id": "GIW4",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "He avoids ______ social media during exams. (use)",
+      "correct_answer": "using",
+      "explanation": "Use the verb pattern required by the main verb."
+    },
+    {
+      "id": "GIW5",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "We hope ______ the project next week. (finish)",
+      "correct_answer": "to finish",
+      "explanation": "Use the verb pattern required by the main verb."
+    },
+    {
+      "id": "GIW6",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "She admitted ______ the mistake. (make)",
+      "correct_answer": "making",
+      "explanation": "Use the verb pattern required by the main verb."
+    },
+    {
+      "id": "GIW7",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "They agreed ______ us with the research. (help)",
+      "correct_answer": "to help",
+      "explanation": "Use the verb pattern required by the main verb."
+    },
+    {
+      "id": "GIW8",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "I really enjoy ______ new technologies. (learn about)",
+      "correct_answer": "learning about",
+      "explanation": "Use the verb pattern required by the main verb."
+    },
+    {
+      "id": "GIW9",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "He promised ______ the documents by Friday. (send)",
+      "correct_answer": "to send",
+      "explanation": "Use the verb pattern required by the main verb."
+    },
+    {
+      "id": "GIW10",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "We considered ______ the meeting online. (hold)",
+      "correct_answer": "holding",
+      "explanation": "Use the verb pattern required by the main verb."
+    },
+    {
+      "id": "GI2_1",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "She refused ______ responsibility for the mistake. (accept)",
+      "correct_answer": "to accept"
+    },
+    {
+      "id": "GI2_2",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "I remember ______ him at a conference several years ago. (meet)",
+      "correct_answer": "meeting"
+    },
+    {
+      "id": "GI2_3",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "They encouraged us ______ for the position. (apply)",
+      "correct_answer": "to apply"
+    },
+    {
+      "id": "GI2_4",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "He admitted ______ a serious error in the report. (make)",
+      "correct_answer": "making"
+    },
+    {
+      "id": "GI2_5",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "We decided ______ the meeting until Friday. (postpone)",
+      "correct_answer": "to postpone"
+    },
+    {
+      "id": "GI2_6",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "She suggested ______ the way the project was organised. (change)",
+      "correct_answer": "changing"
+    },
+    {
+      "id": "GI2_7",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "The manager warned everyone ______ confidential information. (not share)",
+      "correct_answer": "not to share"
+    },
+    {
+      "id": "GI2_8",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "I can't imagine ______ in such a stressful environment. (work)",
+      "correct_answer": "working"
+    },
+    {
+      "id": "GI2_9",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "They managed ______ the problem without outside help. (solve)",
+      "correct_answer": "to solve"
+    },
+    {
+      "id": "GI2_10",
+      "section": "Grammar",
+      "topic": "Gerund and Infinitive",
+      "type": "text",
+      "question": "He avoided ______ the question directly. (answer)",
+      "correct_answer": "answering"
+    },
+    {
+      "id": "PP1",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "I have read / have been reading three articles about AI today.",
+      "correct_answer": "have read",
+      "options": "choice",
+      "explanation": "Completed quantity is emphasized."
+    },
+    {
+      "id": "PP2",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "She has worked / has been working at the university since 2022.",
+      "correct_answer": "has worked / has been working",
+      "options": "choice",
+      "explanation": "Both can be grammatical; simple emphasizes the job/state, continuous emphasizes ongoing activity."
+    },
+    {
+      "id": "PP3",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "We have discussed / have been discussing this issue for two hours.",
+      "correct_answer": "have been discussing",
+      "options": "choice",
+      "explanation": "Duration and ongoing activity are emphasized."
+    },
+    {
+      "id": "PP4",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "He has written / has been writing five emails this morning.",
+      "correct_answer": "has written",
+      "options": "choice",
+      "explanation": "A completed number of emails is emphasized."
+    },
+    {
+      "id": "PP5",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "They have studied / have been studying English for several years.",
+      "correct_answer": "have been studying",
+      "options": "choice",
+      "explanation": "Duration of an ongoing activity."
+    },
+    {
+      "id": "PP6",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "My computer has worked / has been working perfectly since I repaired it.",
+      "correct_answer": "has been working",
+      "options": "choice",
+      "explanation": "Ongoing performance since a past point."
+    },
+    {
+      "id": "PP7",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "How many assignments have you completed / have you been completing this week?",
+      "correct_answer": "have you completed",
+      "options": "choice",
+      "explanation": "Asks about the number completed."
+    },
+    {
+      "id": "PP8",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "Why are you tired? Have you worked / Have you been working all day?",
+      "correct_answer": "Have you been working",
+      "options": "choice",
+      "explanation": "Explains the present result through ongoing activity."
+    },
+    {
+      "id": "PP9",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "I have watched / have been watching three documentaries this week.",
+      "correct_answer": "have watched",
+      "options": "choice",
+      "explanation": "A completed number is emphasized."
+    },
+    {
+      "id": "PP10",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "She has prepared / has been preparing for the presentation since Monday.",
+      "correct_answer": "has been preparing",
+      "options": "choice",
+      "explanation": "Ongoing preparation since Monday."
+    },
+    {
+      "id": "PPF1",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "I ______ three emails this morning, but I still have two more to answer. (write)",
+      "correct_answer": "have written"
+    },
+    {
+      "id": "PPF2",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "She ______ on the same research project since January. (work)",
+      "correct_answer": "has been working"
+    },
+    {
+      "id": "PPF3",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "How long ______ you ______ English? (study)",
+      "correct_answer": "have; been studying"
+    },
+    {
+      "id": "PPF4",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "We ______ this problem several times already. (discuss)",
+      "correct_answer": "have discussed"
+    },
+    {
+      "id": "PPF5",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "He looks exhausted because he ______ on the phone all afternoon. (talk)",
+      "correct_answer": "has been talking"
+    },
+    {
+      "id": "PPF6",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "They ______ several new communication systems this year. (introduce)",
+      "correct_answer": "have introduced"
+    },
+    {
+      "id": "PPF7",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "I ______ never ______ such an interesting presentation. (see)",
+      "correct_answer": "have; seen"
+    },
+    {
+      "id": "PPF8",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "My students ______ increasingly interested in using AI for communication. (become)",
+      "correct_answer": "have become"
+    },
+    {
+      "id": "PPF9",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "She ______ five applications for the position so far. (send)",
+      "correct_answer": "has sent"
+    },
+    {
+      "id": "PPF10",
+      "section": "Grammar",
+      "topic": "Present Perfect Simple vs Continuous",
+      "type": "text",
+      "question": "Why are you covered in paint? What ______ you ______? (do)",
+      "correct_answer": "have; been doing"
+    },
+    {
+      "id": "VOCIN1",
+      "section": "Vocabulary",
+      "topic": "Innovation",
+      "type": "text",
+      "question": "The company is famous for its ______ approach to technology.",
+      "correct_answer": "innovative",
+      "explanation": "Word bank: innovative, inspiration, creative, original, experiment, solution, imagination, breakthrough, design, invention"
+    },
+    {
+      "id": "VOCIN2",
+      "section": "Vocabulary",
+      "topic": "Innovation",
+      "type": "text",
+      "question": "Music is an important source of ______ for many artists.",
+      "correct_answer": "inspiration",
+      "explanation": "Word bank: innovative, inspiration, creative, original, experiment, solution, imagination, breakthrough, design, invention"
+    },
+    {
+      "id": "VOCIN3",
+      "section": "Vocabulary",
+      "topic": "Innovation",
+      "type": "text",
+      "question": "We need a more ______ solution to this problem.",
+      "correct_answer": "creative",
+      "explanation": "Word bank: innovative, inspiration, creative, original, experiment, solution, imagination, breakthrough, design, invention"
+    },
+    {
+      "id": "VOCIN4",
+      "section": "Vocabulary",
+      "topic": "Innovation",
+      "type": "text",
+      "question": "The students used their ______ to create a new project.",
+      "correct_answer": "imagination",
+      "explanation": "Word bank: innovative, inspiration, creative, original, experiment, solution, imagination, breakthrough, design, invention"
+    },
+    {
+      "id": "VOCIN5",
+      "section": "Vocabulary",
+      "topic": "Innovation",
+      "type": "text",
+      "question": "Scientists carried out an ______ to test the theory.",
+      "correct_answer": "experiment",
+      "explanation": "Word bank: innovative, inspiration, creative, original, experiment, solution, imagination, breakthrough, design, invention"
+    },
+    {
+      "id": "VOCIN6",
+      "section": "Vocabulary",
+      "topic": "Innovation",
+      "type": "text",
+      "question": "The new software is based on an ______ idea.",
+      "correct_answer": "original",
+      "explanation": "Word bank: innovative, inspiration, creative, original, experiment, solution, imagination, breakthrough, design, invention"
+    },
+    {
+      "id": "VOCIN7",
+      "section": "Vocabulary",
+      "topic": "Innovation",
+      "type": "text",
+      "question": "The team finally found a ______ to the technical problem.",
+      "correct_answer": "solution",
+      "explanation": "Word bank: innovative, inspiration, creative, original, experiment, solution, imagination, breakthrough, design, invention"
+    },
+    {
+      "id": "VOCIN8",
+      "section": "Vocabulary",
+      "topic": "Innovation",
+      "type": "text",
+      "question": "The invention was an important scientific ______.",
+      "correct_answer": "breakthrough",
+      "explanation": "Word bank: innovative, inspiration, creative, original, experiment, solution, imagination, breakthrough, design, invention"
+    },
+    {
+      "id": "VOCIN9",
+      "section": "Vocabulary",
+      "topic": "Innovation",
+      "type": "text",
+      "question": "The product has a very attractive ______.",
+      "correct_answer": "design",
+      "explanation": "Word bank: innovative, inspiration, creative, original, experiment, solution, imagination, breakthrough, design, invention"
+    },
+    {
+      "id": "VOCIN10",
+      "section": "Vocabulary",
+      "topic": "Innovation",
+      "type": "text",
+      "question": "The Internet has led to many important technological ______.",
+      "correct_answer": "inventions",
+      "explanation": "Word bank: innovative, inspiration, creative, original, experiment, solution, imagination, breakthrough, design, invention"
+    },
+    {
+      "id": "VOCTR1",
+      "section": "Vocabulary",
+      "topic": "Travel",
+      "type": "text",
+      "question": "The mountain village was a beautiful but very ______ place.",
+      "correct_answer": "remote",
+      "explanation": "Word bank: destination, accommodation, journey, breathtaking, exhausted, adventurous, remote, challenging, encounter, unforgettable"
+    },
+    {
+      "id": "VOCTR2",
+      "section": "Vocabulary",
+      "topic": "Travel",
+      "type": "text",
+      "question": "After a ten-hour ______, we finally arrived at our destination.",
+      "correct_answer": "journey",
+      "explanation": "Word bank: destination, accommodation, journey, breathtaking, exhausted, adventurous, remote, challenging, encounter, unforgettable"
+    },
+    {
+      "id": "VOCTR3",
+      "section": "Vocabulary",
+      "topic": "Travel",
+      "type": "text",
+      "question": "The view from the top of the mountain was absolutely ______.",
+      "correct_answer": "breathtaking",
+      "explanation": "Word bank: destination, accommodation, journey, breathtaking, exhausted, adventurous, remote, challenging, encounter, unforgettable"
+    },
+    {
+      "id": "VOCTR4",
+      "section": "Vocabulary",
+      "topic": "Travel",
+      "type": "text",
+      "question": "We stayed in comfortable ______ near the city centre.",
+      "correct_answer": "accommodation",
+      "explanation": "Word bank: destination, accommodation, journey, breathtaking, exhausted, adventurous, remote, challenging, encounter, unforgettable"
+    },
+    {
+      "id": "VOCTR5",
+      "section": "Vocabulary",
+      "topic": "Travel",
+      "type": "text",
+      "question": "The trip was extremely ______, but we learned a lot from it.",
+      "correct_answer": "challenging",
+      "explanation": "Word bank: destination, accommodation, journey, breathtaking, exhausted, adventurous, remote, challenging, encounter, unforgettable"
+    },
+    {
+      "id": "VOCTR6",
+      "section": "Vocabulary",
+      "topic": "Travel",
+      "type": "text",
+      "question": "She loves travelling to unusual places because she is very ______.",
+      "correct_answer": "adventurous",
+      "explanation": "Word bank: destination, accommodation, journey, breathtaking, exhausted, adventurous, remote, challenging, encounter, unforgettable"
+    },
+    {
+      "id": "VOCTR7",
+      "section": "Vocabulary",
+      "topic": "Travel",
+      "type": "text",
+      "question": "Our final ______ was a small island in the Mediterranean.",
+      "correct_answer": "destination",
+      "explanation": "Word bank: destination, accommodation, journey, breathtaking, exhausted, adventurous, remote, challenging, encounter, unforgettable"
+    },
+    {
+      "id": "VOCTR8",
+      "section": "Vocabulary",
+      "topic": "Travel",
+      "type": "text",
+      "question": "After walking for eight hours, everyone was completely ______.",
+      "correct_answer": "exhausted",
+      "explanation": "Word bank: destination, accommodation, journey, breathtaking, exhausted, adventurous, remote, challenging, encounter, unforgettable"
+    },
+    {
+      "id": "VOCTR9",
+      "section": "Vocabulary",
+      "topic": "Travel",
+      "type": "text",
+      "question": "We had an unexpected ______ with a local family.",
+      "correct_answer": "encounter",
+      "explanation": "Word bank: destination, accommodation, journey, breathtaking, exhausted, adventurous, remote, challenging, encounter, unforgettable"
+    },
+    {
+      "id": "VOCTR10",
+      "section": "Vocabulary",
+      "topic": "Travel",
+      "type": "text",
+      "question": "Visiting the ancient city was an ______ experience.",
+      "correct_answer": "unforgettable",
+      "explanation": "Word bank: destination, accommodation, journey, breathtaking, exhausted, adventurous, remote, challenging, encounter, unforgettable"
+    },
+    {
+      "id": "VOCPL1",
+      "section": "Vocabulary",
+      "topic": "Places",
+      "type": "text",
+      "question": "The streets in the old town are very ______, so big buses and trucks cannot drive through them.",
+      "correct_answer": "narrow",
+      "explanation": "Word bank: wide, modern, dangerous, tidy, crowded, deserted, narrow, run-down, popular, messy"
+    },
+    {
+      "id": "VOCPL2",
+      "section": "Vocabulary",
+      "topic": "Places",
+      "type": "text",
+      "question": "During the festival, the main square was extremely ______ with thousands of tourists and locals.",
+      "correct_answer": "crowded",
+      "explanation": "Word bank: wide, modern, dangerous, tidy, crowded, deserted, narrow, run-down, popular, messy"
+    },
+    {
+      "id": "VOCPL3",
+      "section": "Vocabulary",
+      "topic": "Places",
+      "type": "text",
+      "question": "Don't walk alone in that dark park late at night; it can be quite ______.",
+      "correct_answer": "dangerous",
+      "explanation": "Word bank: wide, modern, dangerous, tidy, crowded, deserted, narrow, run-down, popular, messy"
+    },
+    {
+      "id": "VOCPL4",
+      "section": "Vocabulary",
+      "topic": "Places",
+      "type": "text",
+      "question": "My room is always ______ because I never leave my clothes or books on the floor.",
+      "correct_answer": "tidy",
+      "explanation": "Word bank: wide, modern, dangerous, tidy, crowded, deserted, narrow, run-down, popular, messy"
+    },
+    {
+      "id": "VOCPL5",
+      "section": "Vocabulary",
+      "topic": "Places",
+      "type": "text",
+      "question": "After midnight, the village streets became completely ______; there was not a single person outside.",
+      "correct_answer": "deserted",
+      "explanation": "Word bank: wide, modern, dangerous, tidy, crowded, deserted, narrow, run-down, popular, messy"
+    },
+    {
+      "id": "VOCPL6",
+      "section": "Vocabulary",
+      "topic": "Places",
+      "type": "text",
+      "question": "The city council decided to repair the ______ buildings near the station to make the neighbourhood look better.",
+      "correct_answer": "run-down",
+      "explanation": "Word bank: wide, modern, dangerous, tidy, crowded, deserted, narrow, run-down, popular, messy"
+    },
+    {
+      "id": "VOCPL7",
+      "section": "Vocabulary",
+      "topic": "Places",
+      "type": "text",
+      "question": "Barcelona is a very ______ destination for young travellers who love art and culture.",
+      "correct_answer": "popular",
+      "explanation": "Word bank: wide, modern, dangerous, tidy, crowded, deserted, narrow, run-down, popular, messy"
+    },
+    {
+      "id": "VOCPL8",
+      "section": "Vocabulary",
+      "topic": "Places",
+      "type": "text",
+      "question": "His bedroom was so ______ that he couldn't find his English textbook under the pile of clothes.",
+      "correct_answer": "messy",
+      "explanation": "Word bank: wide, modern, dangerous, tidy, crowded, deserted, narrow, run-down, popular, messy"
+    },
+    {
+      "id": "VOCPL9",
+      "section": "Vocabulary",
+      "topic": "Places",
+      "type": "text",
+      "question": "They moved into a ______ apartment building with a glass balcony and an underground garage.",
+      "correct_answer": "modern",
+      "explanation": "Word bank: wide, modern, dangerous, tidy, crowded, deserted, narrow, run-down, popular, messy"
+    },
+    {
+      "id": "VOCPL10",
+      "section": "Vocabulary",
+      "topic": "Places",
+      "type": "text",
+      "question": "The mayor promised to build ______ avenues so that traffic could flow more easily.",
+      "correct_answer": "wide",
+      "explanation": "Word bank: wide, modern, dangerous, tidy, crowded, deserted, narrow, run-down, popular, messy"
+    },
+    {
+      "id": "VOCEM1",
+      "section": "Vocabulary",
+      "topic": "Emotions",
+      "type": "text",
+      "question": "I was extremely ______ before my first solo flight.",
+      "correct_answer": "anxious",
+      "explanation": "Word bank: anxious, exhausted, terrified, relieved, frustrated, amazed, adventurous, embarrassed, confident, disappointed"
+    },
+    {
+      "id": "VOCEM2",
+      "section": "Vocabulary",
+      "topic": "Emotions",
+      "type": "text",
+      "question": "After walking for ten hours, we were completely ______.",
+      "correct_answer": "exhausted",
+      "explanation": "Word bank: anxious, exhausted, terrified, relieved, frustrated, amazed, adventurous, embarrassed, confident, disappointed"
+    },
+    {
+      "id": "VOCEM3",
+      "section": "Vocabulary",
+      "topic": "Emotions",
+      "type": "text",
+      "question": "She felt ______ when she realised everyone had heard her mistake.",
+      "correct_answer": "embarrassed",
+      "explanation": "Word bank: anxious, exhausted, terrified, relieved, frustrated, amazed, adventurous, embarrassed, confident, disappointed"
+    },
+    {
+      "id": "VOCEM4",
+      "section": "Vocabulary",
+      "topic": "Emotions",
+      "type": "text",
+      "question": "He was ______ by how beautiful the mountains were.",
+      "correct_answer": "amazed",
+      "explanation": "Word bank: anxious, exhausted, terrified, relieved, frustrated, amazed, adventurous, embarrassed, confident, disappointed"
+    },
+    {
+      "id": "VOCEM5",
+      "section": "Vocabulary",
+      "topic": "Emotions",
+      "type": "text",
+      "question": "We were very ______ when we finally found our lost luggage.",
+      "correct_answer": "relieved",
+      "explanation": "Word bank: anxious, exhausted, terrified, relieved, frustrated, amazed, adventurous, embarrassed, confident, disappointed"
+    },
+    {
+      "id": "VOCEM6",
+      "section": "Vocabulary",
+      "topic": "Emotions",
+      "type": "text",
+      "question": "I became ______ when the computer stopped working for the third time.",
+      "correct_answer": "frustrated",
+      "explanation": "Word bank: anxious, exhausted, terrified, relieved, frustrated, amazed, adventurous, embarrassed, confident, disappointed"
+    },
+    {
+      "id": "VOCEM7",
+      "section": "Vocabulary",
+      "topic": "Emotions",
+      "type": "text",
+      "question": "The children were ______ when they saw the enormous animal.",
+      "correct_answer": "terrified",
+      "explanation": "Word bank: anxious, exhausted, terrified, relieved, frustrated, amazed, adventurous, embarrassed, confident, disappointed"
+    },
+    {
+      "id": "VOCEM8",
+      "section": "Vocabulary",
+      "topic": "Emotions",
+      "type": "text",
+      "question": "She is very ______ and enjoys travelling to unusual places.",
+      "correct_answer": "adventurous",
+      "explanation": "Word bank: anxious, exhausted, terrified, relieved, frustrated, amazed, adventurous, embarrassed, confident, disappointed"
+    },
+    {
+      "id": "VOCEM9",
+      "section": "Vocabulary",
+      "topic": "Emotions",
+      "type": "text",
+      "question": "He felt ______ after successfully completing the difficult climb.",
+      "correct_answer": "confident",
+      "explanation": "Word bank: anxious, exhausted, terrified, relieved, frustrated, amazed, adventurous, embarrassed, confident, disappointed"
+    },
+    {
+      "id": "VOCEM10",
+      "section": "Vocabulary",
+      "topic": "Emotions",
+      "type": "text",
+      "question": "They were ______ because the trip was cancelled at the last minute.",
+      "correct_answer": "disappointed",
+      "explanation": "Word bank: anxious, exhausted, terrified, relieved, frustrated, amazed, adventurous, embarrassed, confident, disappointed"
+    },
+    {
+      "id": "PAST1",
+      "section": "Grammar",
+      "topic": "Past Simple, Past Continuous and Past Perfect",
+      "type": "text",
+      "question": "When I arrived at the classroom, the lesson ______ already ______. (start)",
+      "correct_answer": "had already started"
+    },
+    {
+      "id": "PAST2",
+      "section": "Grammar",
+      "topic": "Past Simple, Past Continuous and Past Perfect",
+      "type": "text",
+      "question": "While I ______ my presentation, my laptop suddenly stopped working. (give)",
+      "correct_answer": "was giving"
+    },
+    {
+      "id": "PAST3",
+      "section": "Grammar",
+      "topic": "Past Simple, Past Continuous and Past Perfect",
+      "type": "text",
+      "question": "She ______ the article before she wrote her report. (read)",
+      "correct_answer": "had read"
+    },
+    {
+      "id": "PAST4",
+      "section": "Grammar",
+      "topic": "Past Simple, Past Continuous and Past Perfect",
+      "type": "text",
+      "question": "We ______ to the conference last Friday. (go)",
+      "correct_answer": "went"
+    },
+    {
+      "id": "PAST5",
+      "section": "Grammar",
+      "topic": "Past Simple, Past Continuous and Past Perfect",
+      "type": "text",
+      "question": "When the teacher entered, the students ______ a discussion. (have)",
+      "correct_answer": "were having"
+    },
+    {
+      "id": "PAST6",
+      "section": "Grammar",
+      "topic": "Past Simple, Past Continuous and Past Perfect",
+      "type": "text",
+      "question": "He couldn't answer the question because he ______ the topic before. (not study)",
+      "correct_answer": "had not studied"
+    },
+    {
+      "id": "PAST7",
+      "section": "Grammar",
+      "topic": "Past Simple, Past Continuous and Past Perfect",
+      "type": "text",
+      "question": "They ______ dinner when they received the news. (have)",
+      "correct_answer": "were having"
+    },
+    {
+      "id": "PAST8",
+      "section": "Grammar",
+      "topic": "Past Simple, Past Continuous and Past Perfect",
+      "type": "text",
+      "question": "After we ______ the experiment, we analysed the results. (finish)",
+      "correct_answer": "had finished"
+    },
+    {
+      "id": "PAST9",
+      "section": "Grammar",
+      "topic": "Past Simple, Past Continuous and Past Perfect",
+      "type": "text",
+      "question": "I ______ home when I saw an interesting advertisement. (walk)",
+      "correct_answer": "was walking"
+    },
+    {
+      "id": "PAST10",
+      "section": "Grammar",
+      "topic": "Past Simple, Past Continuous and Past Perfect",
+      "type": "text",
+      "question": "By the time the meeting started, everyone ______ their documents. (prepare)",
+      "correct_answer": "had prepared"
+    },
+    {
+      "id": "PASS1",
+      "section": "Grammar",
+      "topic": "Passive Voice",
+      "type": "text",
+      "question": "Scientists developed the technology in the 1990s.",
+      "correct_answer": "The technology was developed in the 1990s."
+    },
+    {
+      "id": "PASS2",
+      "section": "Grammar",
+      "topic": "Passive Voice",
+      "type": "text",
+      "question": "Engineers are testing the new system.",
+      "correct_answer": "The new system is being tested."
+    },
+    {
+      "id": "PASS3",
+      "section": "Grammar",
+      "topic": "Passive Voice",
+      "type": "text",
+      "question": "The company will launch the product next month.",
+      "correct_answer": "The product will be launched next month."
+    },
+    {
+      "id": "PASS4",
+      "section": "Grammar",
+      "topic": "Passive Voice",
+      "type": "text",
+      "question": "Someone has stolen important research data.",
+      "correct_answer": "Important research data has been stolen."
+    },
+    {
+      "id": "PASS5",
+      "section": "Grammar",
+      "topic": "Passive Voice",
+      "type": "text",
+      "question": "They manufacture these computers in several countries.",
+      "correct_answer": "These computers are manufactured in several countries."
+    },
+    {
+      "id": "PASS6",
+      "section": "Grammar",
+      "topic": "Passive Voice",
+      "type": "text",
+      "question": "Researchers are investigating the problem.",
+      "correct_answer": "The problem is being investigated."
+    },
+    {
+      "id": "PASS7",
+      "section": "Grammar",
+      "topic": "Passive Voice",
+      "type": "text",
+      "question": "The university has introduced a new digital system.",
+      "correct_answer": "A new digital system has been introduced by the university."
+    },
+    {
+      "id": "PASS8",
+      "section": "Grammar",
+      "topic": "Passive Voice",
+      "type": "text",
+      "question": "They will announce the results tomorrow.",
+      "correct_answer": "The results will be announced tomorrow."
+    },
+    {
+      "id": "PASS9",
+      "section": "Grammar",
+      "topic": "Passive Voice",
+      "type": "text",
+      "question": "People use this technology in many different industries.",
+      "correct_answer": "This technology is used in many different industries."
+    },
+    {
+      "id": "PASS10",
+      "section": "Grammar",
+      "topic": "Passive Voice",
+      "type": "text",
+      "question": "Someone had already repaired the machine before we arrived.",
+      "correct_answer": "The machine had already been repaired before we arrived."
+    },
+    {
+      "id": "CAUSE1",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "I need to ______ my laptop ______. (repair)",
+      "correct_answer": "have/get; repaired",
+      "explanation": "Pattern: have/get + object + past participle."
+    },
+    {
+      "id": "CAUSE2",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "She ______ her hair ______ yesterday. (cut)",
+      "correct_answer": "had/got; cut",
+      "explanation": "Pattern: have/get + object + past participle."
+    },
+    {
+      "id": "CAUSE3",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "We are going to ______ the office ______. (paint)",
+      "correct_answer": "have/get; painted",
+      "explanation": "Pattern: have/get + object + past participle."
+    },
+    {
+      "id": "CAUSE4",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "He ______ his car ______ every year. (service)",
+      "correct_answer": "has/gets; serviced",
+      "explanation": "Pattern: have/get + object + past participle."
+    },
+    {
+      "id": "CAUSE5",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "They need to ______ the documents ______ into English. (translate)",
+      "correct_answer": "have/get; translated",
+      "explanation": "Pattern: have/get + object + past participle."
+    },
+    {
+      "id": "CAUSE6",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "I should ______ my eyes ______. (test)",
+      "correct_answer": "have/get; tested",
+      "explanation": "Pattern: have/get + object + past participle."
+    },
+    {
+      "id": "CAUSE7",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "She ______ her photograph ______ for her passport. (take)",
+      "correct_answer": "had/got; taken",
+      "explanation": "Pattern: have/get + object + past participle."
+    },
+    {
+      "id": "CAUSE8",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "We ______ our website ______ last month. (redesign)",
+      "correct_answer": "had/got; redesigned",
+      "explanation": "Pattern: have/get + object + past participle."
+    },
+    {
+      "id": "CAUSE9",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "He is going to ______ his computer ______. (upgrade)",
+      "correct_answer": "have/get; upgraded",
+      "explanation": "Pattern: have/get + object + past participle."
+    },
+    {
+      "id": "CAUSE10",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "They ______ the heating system ______ before winter. (check)",
+      "correct_answer": "had/got; checked",
+      "explanation": "Pattern: have/get + object + past participle."
+    },
+    {
+      "id": "CAUSEB1",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "I need to ______ my laptop repaired.",
+      "correct_answer": "have/get",
+      "explanation": "Choose the correct tense/form of have or get."
+    },
+    {
+      "id": "CAUSEB2",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "She ______ her hair cut yesterday.",
+      "correct_answer": "had/got",
+      "explanation": "Choose the correct tense/form of have or get."
+    },
+    {
+      "id": "CAUSEB3",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "We are going to ______ the office painted next month.",
+      "correct_answer": "have/get",
+      "explanation": "Choose the correct tense/form of have or get."
+    },
+    {
+      "id": "CAUSEB4",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "He ______ his car serviced every six months.",
+      "correct_answer": "has/gets",
+      "explanation": "Choose the correct tense/form of have or get."
+    },
+    {
+      "id": "CAUSEB5",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "They ______ their website redesigned last year.",
+      "correct_answer": "had/got",
+      "explanation": "Choose the correct tense/form of have or get."
+    },
+    {
+      "id": "CAUSEB6",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "I should ______ my eyes tested.",
+      "correct_answer": "have/get",
+      "explanation": "Choose the correct tense/form of have or get."
+    },
+    {
+      "id": "CAUSEB7",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "She ______ a professional photographer take her picture.",
+      "correct_answer": "had/got",
+      "explanation": "Choose the correct tense/form of have or get."
+    },
+    {
+      "id": "CAUSEB8",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "We need to ______ the documents translated.",
+      "correct_answer": "have/get",
+      "explanation": "Choose the correct tense/form of have or get."
+    },
+    {
+      "id": "CAUSEB9",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "He ______ his assistant organise the meeting.",
+      "correct_answer": "has/gets",
+      "explanation": "Choose the correct tense/form of have or get."
+    },
+    {
+      "id": "CAUSEB10",
+      "section": "Grammar",
+      "topic": "Causative Have/Get",
+      "type": "text",
+      "question": "They are ______ a new security system installed.",
+      "correct_answer": "having/getting",
+      "explanation": "Choose the correct tense/form of have or get."
+    },
+    {
+      "id": "PC1",
+      "section": "Grammar",
+      "topic": "Passive Voice and Causative Form",
+      "type": "text",
+      "question": "The company ______ (develop) a new system for managing customer data.",
+      "correct_answer": "is developing / develops",
+      "explanation": "The tense is not specified in the source; both may fit different contexts."
+    },
+    {
+      "id": "PC2",
+      "section": "Grammar",
+      "topic": "Passive Voice and Causative Form",
+      "type": "text",
+      "question": "The final decision ______ (make) by the board next week.",
+      "correct_answer": "will be made",
+      "explanation": "Use the passive or causative structure indicated."
+    },
+    {
+      "id": "PC3",
+      "section": "Grammar",
+      "topic": "Passive Voice and Causative Form",
+      "type": "text",
+      "question": "They are repairing our office computers tomorrow. → We are going to ______.",
+      "correct_answer": "have/get our office computers repaired",
+      "explanation": "Use the passive or causative structure indicated."
+    },
+    {
+      "id": "PC4",
+      "section": "Grammar",
+      "topic": "Passive Voice and Causative Form",
+      "type": "text",
+      "question": "Someone has stolen several important documents from the office. → Several important documents ______.",
+      "correct_answer": "have been stolen from the office",
+      "explanation": "Use the passive or causative structure indicated."
+    },
+    {
+      "id": "PC5",
+      "section": "Grammar",
+      "topic": "Passive Voice and Causative Form",
+      "type": "text",
+      "question": "We paid a technician to install the new software. → We ______ the new software ______.",
+      "correct_answer": "had/got; installed",
+      "explanation": "Use the passive or causative structure indicated."
+    },
+    {
+      "id": "PC6",
+      "section": "Grammar",
+      "topic": "Passive Voice and Causative Form",
+      "type": "text",
+      "question": "The report ______ already ______ (send) to all the department heads.",
+      "correct_answer": "has; been sent",
+      "explanation": "Use the passive or causative structure indicated."
+    },
+    {
+      "id": "PC7",
+      "section": "Grammar",
+      "topic": "Passive Voice and Causative Form",
+      "type": "text",
+      "question": "She gets a professional photographer to take her business photos every year. → She ______ her business photos ______.",
+      "correct_answer": "has/gets; taken",
+      "explanation": "Use the passive or causative structure indicated."
+    },
+    {
+      "id": "PC8",
+      "section": "Grammar",
+      "topic": "Passive Voice and Causative Form",
+      "type": "text",
+      "question": "People believe that the company will introduce a four-day working week. → The company ______ to introduce a four-day working week.",
+      "correct_answer": "is believed",
+      "explanation": "Use the passive or causative structure indicated."
+    },
+    {
+      "id": "PC9",
+      "section": "Grammar",
+      "topic": "Passive Voice and Causative Form",
+      "type": "text",
+      "question": "They are going to paint the outside of our building next month. → We are going to ______.",
+      "correct_answer": "have/get the outside of our building painted",
+      "explanation": "Use the passive or causative structure indicated."
+    },
+    {
+      "id": "PC10",
+      "section": "Grammar",
+      "topic": "Passive Voice and Causative Form",
+      "type": "text",
+      "question": "The documents must ______ (sign) before the meeting begins.",
+      "correct_answer": "be signed",
+      "explanation": "Use the passive or causative structure indicated."
+    },
+    {
+      "id": "CULTURE1",
+      "section": "Vocabulary",
+      "topic": "Culture and Society",
+      "type": "text",
+      "question": "Modern universities bring together students from many different cultural ______. This creates greater cultural ______ and gives students the opportunity to learn about different traditions and social ______. Such cultural ______ can have a positive ______ on students' attitudes. It can also help them develop greater ______ towards people who are different from them. For many international students, joining a university ______ provides a sense of ______. At the same time, universities can offer new educational and professional ______. These experiences can influence a student's cultural ______ and understanding of the world.",
+      "correct_answer": [
+        "backgrounds",
+        "diversity",
+        "norms",
+        "exchange",
+        "impact",
+        "tolerance",
+        "community",
+        "belonging",
+        "opportunities",
+        "identity"
+      ],
+      "explanation": "Word bank: identity, community, tolerance, diversity, belonging, background, norms, opportunities, impact, exchange."
+    },
+    {
+      "id": "SPEAK1",
+      "section": "Speaking",
+      "topic": "Sample Speaking Answers",
+      "type": "text",
+      "question": "How do you decide whether information you find online is reliable?",
+      "correct_answer": "I check the source, the author's expertise and the publication date. I also compare the information with other reliable sources and look for evidence.",
+      "explanation": "Sample answer; users may give other reasonable answers."
+    },
+    {
+      "id": "SPEAK2",
+      "section": "Speaking",
+      "topic": "Sample Speaking Answers",
+      "type": "text",
+      "question": "Why can misleading or inaccurate information spread so quickly?",
+      "correct_answer": "It spreads quickly because people share emotional or surprising posts without checking them. Social media algorithms can also promote content that attracts attention.",
+      "explanation": "Sample answer; users may give other reasonable answers."
+    },
+    {
+      "id": "SPEAK3",
+      "section": "Speaking",
+      "topic": "Sample Speaking Answers",
+      "type": "text",
+      "question": "Who should take the greatest responsibility for combating misinformation: governments, technology companies or individual users?",
+      "correct_answer": "All three share responsibility. Governments should support media literacy, technology companies should limit the spread of harmful false content, and users should check information before sharing it.",
+      "explanation": "Sample answer; users may give other reasonable answers."
+    },
+    {
+      "id": "SPEAK4",
+      "section": "Speaking",
+      "topic": "Sample Speaking Answers",
+      "type": "text",
+      "question": "How have your reading habits changed over the years?",
+      "correct_answer": "I used to read mostly printed books, but now I also read e-books and online articles. Digital reading is convenient, although I still enjoy paper books.",
+      "explanation": "Sample answer; users may give other reasonable answers."
+    },
+    {
+      "id": "SPEAK5",
+      "section": "Speaking",
+      "topic": "Sample Speaking Answers",
+      "type": "text",
+      "question": "What advantages do printed books offer compared with digital reading materials?",
+      "correct_answer": "Printed books can reduce screen time, make it easier to focus and allow readers to turn pages and make notes. They also do not need batteries or an internet connection.",
+      "explanation": "Sample answer; users may give other reasonable answers."
+    },
+    {
+      "id": "SPEAK6",
+      "section": "Speaking",
+      "topic": "Sample Speaking Answers",
+      "type": "text",
+      "question": "Do you think traditional libraries will still be necessary in the future?",
+      "correct_answer": "Yes. Libraries provide free access to books and information, quiet study spaces and community activities. They can also help people who do not have reliable internet access.",
+      "explanation": "Sample answer; users may give other reasonable answers."
+    },
+    {
+      "id": "WRITE1",
+      "section": "Writing",
+      "topic": "Opinion Essay",
+      "type": "text",
+      "question": "Traditional university education is becoming less important because people can learn almost any professional skill online. Do you agree or disagree?",
+      "correct_answer": "Sample answer: I partly disagree with this statement. Online learning has made education more flexible and accessible, and people can develop many professional skills through courses, tutorials and practical projects. However, universities offer more than information. They provide structured programmes, expert guidance, teamwork, academic feedback and opportunities to build professional networks. Some fields also require laboratories, supervised practice or formal qualifications. In my opinion, online learning is a valuable alternative and supplement, but it cannot completely replace traditional university education. The best approach is to combine both methods."
+    }
+  ]
+}
