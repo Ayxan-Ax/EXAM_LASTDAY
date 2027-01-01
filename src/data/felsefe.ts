@@ -1154,8 +1154,8 @@ export const felsefeQuestions: Question[] = [
       "a": "Fəlsəfənin əsas məsələsi fəlsəfənin nəyi öyrənməsindən ibarətdir.",
       "b": "Fəlsəfəin əsas məsələsi dünyanın dərk edilməsi məsələsini özündə ehtiva edir.",
       "c": "Fəlsəfənin əsas məsələsi materita və varlığın öyrənilməsi məsələsidir.",
-      "d": "Fəlsənin əsas məsələsi təfəkkürün varlığa münasibəti məsələsidir.E) Fəlsəfənin əsas məsələsi dünyada insanın yeri və rolu məsələsidir.",
-      "e": ""
+      "d": "Fəlsənin əsas məsələsi təfəkkürün varlığa münasibəti məsələsidir.",
+      "e": "Fəlsəfənin əsas məsələsi dünyada insanın yeri və rolu məsələsidir."
     },
     "correctAnswer": "d"
   },
