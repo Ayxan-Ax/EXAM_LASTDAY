@@ -929,7 +929,7 @@ export const felsefeQuestions: Question[] = [
       "d": "Yunanlılar arasında ən fərqlənən filosof",
       "e": "Universal zəka sahibi."
     },
-    "correctAnswer": "e"
+    "correctAnswer": "a"
   },
   {
     "id": 78,
