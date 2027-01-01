@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "EXEM_IS_TOMMORROW",
+  title: "EXAM_IS_TOMMORROW",
   description: "an exam preparation app for AzTU students",
 };
 
