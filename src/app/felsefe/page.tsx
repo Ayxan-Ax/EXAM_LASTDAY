@@ -16,6 +16,34 @@ export interface MistakeStat {
   wrongCount: number;
 }
 
+const shuffleQuestionOptions = (q: Question): Question => {
+  if (q.correctAnswer === '?') return q;
+
+  const keys = ['a', 'b', 'c', 'd', 'e'] as const;
+  const validEntries = keys
+    .map((k) => ({ key: k, text: q.options[k] }))
+    .filter((entry) => entry.text.trim() !== '');
+
+  const shuffled = [...validEntries].sort(() => Math.random() - 0.5);
+
+  const newOptions: Question['options'] = { a: '', b: '', c: '', d: '', e: '' };
+  let newCorrect: Question['correctAnswer'] = q.correctAnswer;
+
+  shuffled.forEach((item, idx) => {
+    const targetKey = keys[idx];
+    newOptions[targetKey] = item.text;
+    if (item.key === q.correctAnswer) {
+      newCorrect = targetKey;
+    }
+  });
+
+  return {
+    ...q,
+    options: newOptions,
+    correctAnswer: newCorrect,
+  };
+};
+
 export default function FelsefePage() {
   const [screen, setScreen] = useState<Screen>('setup');
   const [range, setRange] = useState<QuestionRange>('1-50');
@@ -46,7 +74,7 @@ export default function FelsefePage() {
     document.documentElement.classList.toggle('dark', isDark);
   }, [isDark]);
 
-useEffect(() => {
+  useEffect(() => {
     let cancelled = false;
     (async () => {
       try {
@@ -80,7 +108,10 @@ useEffect(() => {
   const startQuiz = () => {
     let filtered: Question[] = [];
     if (range === 'mix') {
-      filtered = [...felsefeQuestions].sort(() => Math.random() - 0.5);
+      filtered = [...felsefeQuestions]
+        .sort(() => Math.random() - 0.5)
+        .slice(0, 50)
+        .map(shuffleQuestionOptions);
     } else if (range === 'mistakes') {
       const mistakeIds = mistakes.map((m) => m.questionId);
       filtered = mistakeIds
@@ -136,11 +167,11 @@ useEffect(() => {
   };
 
   return (
-    <main className="min-h-screen bg-[#F4F6F4] dark:bg-[#0B120F] text-[#141A17] dark:text-[#E7ECE9] py-10 px-4 transition-colors">
+    <main className="min-h-screen bg-[#FAFAFA] dark:bg-[#0A0A0A] text-[#111827] dark:text-[#EDEDED] py-10 px-4 transition-colors">
       <div className="max-w-2xl mx-auto flex items-center justify-between mb-4">
         <Link
           href="/"
-          className="inline-flex items-center gap-1 text-xs text-[#5C6660] dark:text-[#8E9C94] hover:text-[#141A17] dark:hover:text-[#E7ECE9]"
+          className="inline-flex items-center gap-1 text-xs text-[#71717A] hover:text-[#111827] dark:hover:text-[#EDEDED]"
         >
           <ArrowLeft className="w-3.5 h-3.5" /> Ana səhifə
         </Link>
@@ -148,7 +179,7 @@ useEffect(() => {
         <button
           onClick={toggleTheme}
           aria-label="Temanı dəyiş"
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#DDE3DF] dark:border-[#22332B] bg-white dark:bg-[#111A16] text-xs font-medium text-[#141A17] dark:text-[#E7ECE9] hover:border-[#0F3D2E] dark:hover:border-[#2F7A5D] transition-colors cursor-pointer"
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-[#E5E7EB] dark:border-[#262626] bg-white dark:bg-[#141414] text-xs font-medium text-[#52525B] dark:text-[#A1A1AA] hover:text-[#111827] dark:hover:text-[#EDEDED] transition-colors cursor-pointer"
         >
           {isDark ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />}
           {isDark ? 'Light' : 'Dark'}
